@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**Eduardo-Navis/Eduardo-Navis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Developer with a degree in Computer Science.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Web Developer
+- Passionate about software engineering
+- Currently improving my C# and .NET skills
+- Exploring Artificial Intelligence and Cybersecurity
+
+## Tech Stack
+
+- C# / .NET
+- JavaScript / TypeScript
+- React
+- PostgreSQL
+- Git & GitHub
+
+## Currently working on
+
+Personal projects focused on web development,
+financial management and software automation.
