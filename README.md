@@ -1,44 +1,33 @@
-<h1 align="center">Hi there, I'm Eduardo D. Navis </h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=160&section=header&text=Eduardo%20D%20Navis&fontSize=38&fontColor=c9d1d9&fontAlignY=40" width="100%" alt="Eduardo D Navis" />
 
 <p align="center">
-  Software Developer · Computer Science graduate · Web Developer
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=Software+Developer;Computer+Science+Graduate;Web+Developer;Improving+my+C%23+and+.NET+skills;Exploring+AI+and+Cybersecurity" alt="Typing animation" />
 </p>
 
 ---
 
-## 🚀 About me
+## About me
 
-- 💻 Web Developer passionate about software engineering
-- 📚 Currently improving my **C#** and **.NET** skills
-- 🤖 Exploring **Artificial Intelligence** and **Cybersecurity**
-- 🔨 Building personal projects in web development, financial management and software automation
+Software Developer with a degree in Computer Science, passionate about software engineering.
 
-## 🛠️ Tech Stack
+- Web Developer
+- Currently improving my C# and .NET skills
+- Exploring Artificial Intelligence and Cybersecurity
+- Building personal projects focused on web development, financial management and software automation
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## Tech Stack
 
-## 📌 Featured projects
+![C#](https://img.shields.io/badge/C%23-30363d?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-30363d?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-30363d?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-30363d?style=flat-square&logo=github&logoColor=white)
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project name](https://github.com/yourusername/project) | One-line description | C#, .NET |
-| [Another project](https://github.com/yourusername/another) | One-line description | React, TypeScript |
+## Connect
 
-## 📊 GitHub stats
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-navis/)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
-
-## 📫 Get in touch
-
-<a href="https://www.linkedin.com/in/yourusername"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=100&section=footer" width="100%" alt="" />
